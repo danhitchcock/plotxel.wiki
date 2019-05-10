@@ -1,0 +1,24 @@
+# API Reference
+
+# Plotxel - Your canvas
+
+
+
+
+#class Chart:
+
+The chart is a base class for Scatter and Bar Charts. It isn't initialized by itself, but holds common attributes.
+
+
+Attributes:
+
+    dim: (list,  [300, 150]) # pixel dimensions of the charting area
+    xlim: (list, []) # data range 
+    ylim: list []
+
+marker properties  
+    
+    marker_size: int, 10
+    marker_shape: str, 'circle'
+
+
